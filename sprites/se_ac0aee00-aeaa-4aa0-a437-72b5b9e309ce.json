@@ -2,7 +2,12 @@
   "stableId": "se_ac0aee00-aeaa-4aa0-a437-72b5b9e309ce",
   "isStage": false,
   "name": "Hero",
-  "variables": {},
+  "variables": {
+    "var_ee9532c4-64bf-4f07-8a3c-28afd1e507d5": [
+      "score",
+      100
+    ]
+  },
   "lists": {},
   "broadcasts": {},
   "blocks": {
