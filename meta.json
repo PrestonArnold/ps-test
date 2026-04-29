@@ -1,0 +1,9 @@
+{
+  "monitors": [],
+  "extensions": [],
+  "meta": {
+    "semver": "3.0.0",
+    "vm": "5.0.299",
+    "agent": "Node.js/24"
+  }
+}

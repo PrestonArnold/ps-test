@@ -1,0 +1,61 @@
+{
+  "stableId": "se_ac0aee00-aeaa-4aa0-a437-72b5b9e309ce",
+  "isStage": false,
+  "name": "Sprite1",
+  "variables": {},
+  "lists": {},
+  "broadcasts": {},
+  "blocks": {
+    "a": {
+      "opcode": "event_whenflagclicked",
+      "next": "b",
+      "parent": null,
+      "inputs": {},
+      "fields": {},
+      "shadow": false,
+      "topLevel": true,
+      "x": 52,
+      "y": 144
+    },
+    "b": {
+      "opcode": "motion_movesteps",
+      "next": null,
+      "parent": "a",
+      "inputs": {
+        "STEPS": [
+          1,
+          [
+            4,
+            "10"
+          ]
+        ]
+      },
+      "fields": {},
+      "shadow": false,
+      "topLevel": false
+    }
+  },
+  "comments": {},
+  "currentCostume": 0,
+  "costumes": [
+    {
+      "name": "costume1",
+      "assetId": "927d672925e7b99f7813735c484c6922",
+      "dataFormat": "svg",
+      "md5ext": "927d672925e7b99f7813735c484c6922.svg",
+      "rotationCenterX": 30.74937882782359,
+      "rotationCenterY": 58.864768144346826,
+      "bitmapResolution": 1
+    }
+  ],
+  "sounds": [],
+  "volume": 100,
+  "layerOrder": 0,
+  "visible": true,
+  "x": 0,
+  "y": 0,
+  "size": 100,
+  "direction": 90,
+  "draggable": false,
+  "rotationStyle": "all around"
+}
